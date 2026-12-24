@@ -1,0 +1,23 @@
+{
+  "name": "rakit-workspace",
+  "type": "module",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev:cli": "bun run --cwd packages/create-rakit dev",
+    "build:cli": "bun run --cwd packages/create-rakit build",
+    "check:cli": "bun run --cwd packages/create-rakit check",
+    "lint:cli": "bun run --cwd packages/create-rakit lint",
+    "fmt:cli": "bun run --cwd packages/create-rakit fmt",
+    "test:cli": "bun run --cwd packages/create-rakit test"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^7"
+  }
+}
