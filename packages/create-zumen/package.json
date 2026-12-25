@@ -1,10 +1,21 @@
 {
-  "name": "create-rakit",
+  "name": "create-zumen",
   "version": "0.1.0",
   "description": "Scaffold Express, Elysia, or Turborepo TypeScript starters with npm, pnpm, or bun",
+  "author": "thheor",
   "type": "module",
+  "keywords": [
+    "scaffold",
+    "express",
+    "elysia",
+    "turborepo",
+    "typescript",
+    "npm",
+    "pnpm",
+    "bun"
+  ],
   "bin": {
-    "create-rakit": "./dist/index.js"
+    "create-zumen": "./dist/index.js"
   },
   "files": [
     "dist",
@@ -23,11 +34,16 @@
     "node": ">=22.18.0"
   },
   "dependencies": {
-    "@clack/prompts": "^1.9.0"
+    "@clack/prompts": "^1.9.0",
+    "commander": "^15.1.0"
   },
   "devDependencies": {
     "@types/bun": "^1.5.0",
     "@types/node": "^26.6.12",
     "typescript": "^7.1.2"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/thheor/zumen.git"
   }
 }

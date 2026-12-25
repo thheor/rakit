@@ -1,5 +1,5 @@
 {
-  "name": "rakit-workspace",
+  "name": "zumen-workspace",
   "type": "module",
   "private": true,
   "workspaces": [
@@ -7,12 +7,12 @@
     "packages/*"
   ],
   "scripts": {
-    "dev:cli": "bun run --cwd packages/create-rakit dev",
-    "build:cli": "bun run --cwd packages/create-rakit build",
-    "check:cli": "bun run --cwd packages/create-rakit check",
-    "lint:cli": "bun run --cwd packages/create-rakit lint",
-    "fmt:cli": "bun run --cwd packages/create-rakit fmt",
-    "test:cli": "bun run --cwd packages/create-rakit test"
+    "dev:cli": "bun run --cwd packages/create-zumen dev",
+    "build:cli": "bun run --cwd packages/create-zumen build",
+    "check:cli": "bun run --cwd packages/create-zumen check",
+    "lint:cli": "bun run --cwd packages/create-zumen lint",
+    "fmt:cli": "bun run --cwd packages/create-zumen fmt",
+    "test:cli": "bun run --cwd packages/create-zumen test"
   },
   "devDependencies": {
     "@types/bun": "latest"
