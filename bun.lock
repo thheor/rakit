@@ -11,14 +11,15 @@
         "typescript": "^7",
       },
     },
-    "packages/create-rakit": {
-      "name": "create-rakit",
+    "packages/create-zumen": {
+      "name": "create-zumen",
       "version": "0.1.0",
       "bin": {
-        "create-rakit": "./dist/index.js",
+        "create-zumen": "./dist/index.js",
       },
       "dependencies": {
         "@clack/prompts": "^1.9.0",
+        "commander": "^15.1.0",
       },
       "devDependencies": {
         "@types/bun": "^1.5.0",
@@ -80,7 +81,9 @@
 
     "bun-types": ["bun-types@1.5.0", "", { "dependencies": { "@types/node": "*", "undici-types": "*" } }, "sha512-HRxf3tNMrtEtkN0nxmBQYyMGxXufB67mFDxuDqxjvBsPsl7w1sdegPZbB7m8I57YhK+wMCNQt3yaKI4NFATr6w=="],
 
-    "create-rakit": ["create-rakit@workspace:packages/create-rakit"],
+    "commander": ["commander@15.1.0", "", {}, "sha512-cgnQ88TRrWcC7pVq46RzJVRMktu3W2RcbnoidnfBsl1bmDCBwJS/udcIZpKoCrbAYYaCqsz1yZCVIgbIaU3ddQ=="],
+
+    "create-zumen": ["create-zumen@workspace:packages/create-zumen"],
 
     "fast-string-truncated-width": ["fast-string-truncated-width@3.0.3", "", {}, "sha512-0jjjIEL6+0jag3l2XWWizO64/aZVtpiGE3t0Zgqxv0DPuxiMjvB3M24fCyhZUO4KomJQPj3LTSUnDP3GpdwC0g=="],
 
